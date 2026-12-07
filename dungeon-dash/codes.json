@@ -5,6 +5,12 @@
    "reward": "gems:25",
    "minRuns": 1,
    "note": "Welcome to Dungeon Dash! Here are some gems to get you started."
+  },
+  {
+   "h": "f8d29c184859b81b7cc1b9e677d2c4c96ca27d15ff5c98aad1e4c6f42085f1fe",
+   "reward": "gold:500",
+   "clear": "crypt",
+   "note": "For those who conquered The Crypt on Hard."
   }
  ]
 }
